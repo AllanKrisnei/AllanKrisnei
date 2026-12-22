@@ -55,16 +55,6 @@ Atualmente, direciono meus estudos para o ecossistema Java e Spring, buscando ap
 
 ---
 
-##  GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5D4&icon_color=00F5D4&bg_color=0D1117" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5D4&bg_color=0D1117" />
-
-</div>
-
 ---
 
 <div align="center">
