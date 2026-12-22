@@ -1,44 +1,76 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=250&section=header&text=Ol%C3%A1,%20meu%20nome%20%C3%A9%20Allan%20Krisnei&fontSize=32&fontColor=00f5d4&animation=typing" width="100%" />
-</div>
-
-<br>
+# 👨‍💻 Allan Krisnei
 
 <div align="center">
-  <p><i>Estudante de Sistemas de Informação & Apaixonado por Tecnologia</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:008080,100:001F2B&height=220&section=header&text=ALLAN%20KRISNEI&fontSize=42&fontColor=00F5D4&animation=fadeIn&fontAlignY=35&desc=BACKEND%20DEVELOPER%20%7C%20JAVA%20%7C%20SPRING&descSize=16&descAlignY=55&descColor=FFFFFF" width="100%"/>
+
+**Backend Developer | Java | Spring | Docker | SQL**
+
+Desenvolvedor focado em backend, construção de APIs e desenvolvimento de soluções utilizando o ecossistema Java.
+
+[LinkedIn](https://www.linkedin.com/in/allan-krisnei-costa-santos-086b31401) • [GitHub](https://github.com/)
+
 </div>
 
 ---
 
-###  Sobre Mim
+## 🚀 Sobre mim
 
-Meu nome é **Allan Krisnei**, sou estudante de **Sistemas de Informação** no **Instituto Federal de Sergipe (IFS)** e apaixonado por tecnologia e jogos desde criança.
+Olá! Sou **Allan Krisnei**, estudante de Sistemas de Informação no Instituto Federal de Sergipe (IFS) e desenvolvedor com foco em Backend.
 
-Sempre busco evoluir constantemente, aprender coisas novas e me desafiar para crescer tanto pessoal quanto profissionalmente. Tenho como objetivo utilizar a tecnologia para transformar soluções complexas em algo simples, acessível e eficiente.
+Tenho interesse no desenvolvimento de aplicações robustas, organização de código, arquitetura de software e gerenciamento de bancos de dados.
+
+Atualmente, direciono meus estudos para o ecossistema Java e Spring, buscando aprimorar minhas habilidades e desenvolver projetos que resolvam problemas reais.
 
 ---
 
-###  Conecte-se Comigo
+## 🛠️ Tecnologias e ferramentas
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/allan-krisnei-costa-santos-086b31401" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/krisnei_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+<div align="center">
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=java,spring,docker" />
+
+### Banco de dados
+
+<img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+
+### Ferramentas
+
+<img src="https://skillicons.dev/icons?i=git,github" />
+
 </div>
 
 ---
 
-###  Linguagens de Programação
+## 📚 Conhecimentos
 
-<p align="left">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-</p>
+- **Java:** desenvolvimento de aplicações backend.
+- **Spring:** desenvolvimento de aplicações e APIs.
+- **SQL:** consultas e manipulação de dados.
+- **MySQL e PostgreSQL:** gerenciamento de bancos de dados relacionais.
+- **Docker:** conteinerização de aplicações.
+- **Git e GitHub:** versionamento e gerenciamento de projetos.
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5D4&icon_color=00F5D4&bg_color=0D1117" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5D4&bg_color=0D1117" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 Transformando conhecimento em código.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F2B,100:008080&height=100&section=footer" width="100%"/>
+
+</div>
