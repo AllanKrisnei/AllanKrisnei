@@ -1,4 +1,4 @@
-# 👨‍💻 Allan Krisnei
+#  Allan Krisnei
 
 <div align="center">
 
@@ -14,7 +14,7 @@ Desenvolvedor focado em backend, construção de APIs e desenvolvimento de solu�
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
 Olá! Sou **Allan Krisnei**, estudante de Sistemas de Informação no Instituto Federal de Sergipe (IFS) e desenvolvedor com foco em Backend.
 
@@ -24,7 +24,7 @@ Atualmente, direciono meus estudos para o ecossistema Java e Spring, buscando ap
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <div align="center">
 
@@ -44,7 +44,7 @@ Atualmente, direciono meus estudos para o ecossistema Java e Spring, buscando ap
 
 ---
 
-## 📚 Conhecimentos
+##  Conhecimentos
 
 - **Java:** desenvolvimento de aplicações backend.
 - **Spring:** desenvolvimento de aplicações e APIs.
@@ -55,7 +55,7 @@ Atualmente, direciono meus estudos para o ecossistema Java e Spring, buscando ap
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -69,7 +69,7 @@ Atualmente, direciono meus estudos para o ecossistema Java e Spring, buscando ap
 
 <div align="center">
 
-### 💻 Transformando conhecimento em código.
+###  Transformando conhecimento em código.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F2B,100:008080&height=100&section=footer" width="100%"/>
 
